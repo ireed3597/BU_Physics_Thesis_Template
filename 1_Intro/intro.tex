@@ -1,0 +1,34 @@
+\chapter{Introduction}
+\label{chapter:Introduction}
+\thispagestyle{myheadings}
+\graphicspath{{1_Intro/Figures/}}
+
+\section{First}
+\label{sec:ex_sec_1}
+This is an example of a section in a chapter with a footnote\footnote{An example footnote}.
+
+\section{Second}
+\label{sec:ex_sec_2}
+BU requires a list of all abbreviation at the start of your thesis. Here is an example of using a command to auto add them so you don't have to manually do it. Quantum Chromo-Dynamics (QCD)\nomenclature{QCD}{Quantum Chromo-Dynamics}.
+\begin{figure}
+    \centering
+    \includegraphics[width=0.7\textwidth]{SM.png}
+    \caption{Any entry in your .bib file can be called like so, \cite{wiki_SM}.}
+    \label{fig:SM}
+\end{figure}
+
+With the labels, it is easy to refer to a specific equation, section or figure without knowing the exact number, for example, this points to the figure above\ref{fig:SM}.
+
+\subsection{First Second}
+\label{ssec:ex_sub_sec_1}
+Subsections and subsubsections can be added by putting ``sub'' the appropriate number of times in the header.
+Adding the ``s'' in front of ``sec'' is purely a book keeping convention.
+
+\subsection{Second Second}
+\label{ssec:ex_sub_sec_2}
+Any equation can also be labeled.
+\begin{equation}
+\begin{split}       
+F = m a
+\end{split}
+\end{equation}\label{eq:Fma}
