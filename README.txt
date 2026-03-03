@@ -1,6 +1,8 @@
 Author: Ian Reed (iareed@bu.edu)
 Compliant With Thesis Requirement as of January 2026
 
+Make sure LaTeX is working on your system. Follow this guide https://www.latex-project.org/get/ if you don't already have it.
+
 This is an updated version of the BU Engineering MS Thesis and PhD Dissertation template by Janusz Konrad (jkonrad@bu.edu) from 2014 for use by the Physics Department.
 It has been updated to use newer packages and handling of requirements.
 
